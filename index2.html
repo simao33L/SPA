@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt- BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashSaude</title>
+       <link rel="stylesheat" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap">
+        <link rel="stylesheet" href="css/index2.css">
+</head>
+<div>
+    <aside id="coluna-perfil">
+
+        <!-- LOGO DA EMPRESA -->
+        <!-- Repare no 'id' da imagem: o JavaScript vai usar esse ID depois para trocar
+             a logo pela foto do usuário quando ele fizer login -->
+        <img id="img-perfil" src="img/perfil1.webp" alt="Logo">
+    
+        <!-- NOME DA EMPRESA -->
+        <!-- O 'id' aqui também é importante: o JS vai
+          trocar "SAEPSaude" pelo nome do usuário -->
+        <h2 id="nome-perfil">SAEPSaude</h2>
+    
+        <!-- TOTAIS DE ATIVIDADES E CALORIAS -->
+        <!-- Cada <span> com 'id' será preenchido pelo JavaScript com os dados do banco -->
+        <div class="info-totais">
+            <div>
+                <span id="total-atividades" class="numero-grande">0</span>
+                <p>Qtd. Atividades</p>
+            </div>
+            <div>
+                <span id="total-calorias" class="numero-grande">0</span>
+                <p>Qtd. Calorias</p>
+            </div>
+        </div>
+    
+        <!-- BOTÃO ATIVIDADE -->
+        <!-- O 'disabled' significa que ele começa desabilitado (cinza, não clica) -->
+        <!-- Regra 3: "O botão Atividades deve estar desabilitado para usuários não logados" -->
+        <button id="btn-atividade" class="btn-atividade" disabled>Atividade</button>
+    
+        <!-- RODAPE -->
+        <!-- Regra 4: texto "SAEPSaude", ícones das redes, "Copyright-2024" -->
+        <footer id="rodape">
+            <p>SAEPSaude</p>
+            <div>
+                <img src="img/instragram.jfif" alt="Instagram" width="20">
+                <img src="img/ttk.png" alt="Tiktok" width="20">
+                <img src="img/face.png" alt="Facebook" width="20">
+            </div>
+            <p>Copyright-2024</p>
+        </footer>
+    
+    </aside>
+    <main id="coluna-principal">
+
+        <!-- CABEÇALHO: Botão Login no canto superior direito (regra 5.1) -->
+        <header class="cabecalho-main">
+            <button id="btn-login-logout">Login</button>
+        </header>
+    
+        <!-- FILTROS: Corrida, Caminhada, Trilha (regra 5.2) -->
+        <div id="secao-filtros">
+            <button class="btn-filter" onclick="filtrar('corrida')">Corrida</button>
+            <button class="btn-filter" onclick="filtrar('caminhada')">Caminhada</button>
+            <button class="btn-filter" onclick="filtrar('trilha')">Trilha</button>
+        </div>
+    
+        <!-- LISTA DE ATIVIDADES (regra 6) -->
+        <!-- Essa div começa VAZIA. O JavaScript vai preencher ela com os dados do banco! -->
+        <div id="lista-atividades">
+            <p>As atividades vão aparecer aqui...</p>
+        </div>
+    
+        <!-- PAGINAÇÃO (regra 7) -->
+        <div id="secao-paginacao">
+            <button id="btn-primeira" class="btn-paginacao">Primeira</button>
+            <button id="btn-anterior" class="btn-paginacao">Anterior</button>
+            <span id="pagina-atual" class="pagina-ativa">1</span>
+            <button id="btn-proxima" class="btn-paginacao">Próxima</button>
+            <button id="btn-ultima" class="btn-paginacao">Última</button>
+        </div>
+    
+    </main>
+</div>
+
+</body>
+
+</html>

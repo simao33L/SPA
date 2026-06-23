@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+body {
+    background-color: #f5f5f5;  
+    display: flex;
+    min-height: 100vh;
+}
+.coluna-perfil{
+    width: 30%;
+    background-color: #FFFFFF;
+color: #FFFFFF;
+padding: 30px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.coluna-principal{
+    width: 70%;
+    padding: 30px
+}
+/* Imagem do perfil: redonda e com tamanho fixo */
+#coluna-perfil img#img-perfil {
+    width: 150px;
+    border-radius: 50%;       /* Deixa a imagem redonda */
+    margin-bottom: 10px;
+}
+
+/* Os números grandes (totais) */
+.numero-grande {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Os totais ficam lado a lado */
+.info-totais {
+    display: flex;
+    gap: 30px;                /* Espaço entre os dois blocos */
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Botão Atividade (Seção 1.1, regra 3) */
+.btn-atividade {
+    background: transparent;      /* Fundo transparente */
+    color: #FFFFFF;
+    border: none;
+    border-top: 1px solid #FFFFFF;
+    border-bottom: 1px solid #FFFFFF;
+    padding: 12px;
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Quando desabilitado, fica mais apagado */
+.btn-atividade:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+/* Rodapé (Seção 1.1, regra 4) */
+#rodape {
+    margin-top: auto;      /* O 'auto' empurra o rodapé para o fundo do aside */
+    text-align: center;
+    color: #FFFFFF;
+}
+
+#rodape img {
+    margin: 5px;
+}
+/* Cabeçalho: Botão Login alinhado à direita (Seção 1.1, regra 5.1) */
+.cabecalho-main {
+    display: flex;
+    justify-content: flex-end;    /* Empurra tudo para a direita */
+    margin-bottom: 20px;
+}
+
+/* Botão Login: fundo branco, texto #333333 */
+#btn-login-logout {
+    background: #FFFFFF;
+    color: #333333;
+    border: 1px solid #ccc;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Filtros: Background #333333, fonte #FFFFFF (regra 5.2) */
+#secao-filtros {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-filtro {
+    background-color: #333333;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Paginação (regra 7) */
+#secao-paginacao {
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.btn-paginacao {
+    background-color: #333333;
+    color: #FFFFFF;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-paginacao:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Página ativa: fundo #483DAD (regra 7.2) */
+.pagina-ativa {
+    background-color: #483DAD;
+    color: #FFFFFF;
+    padding: 6px 12px;
+}
+
